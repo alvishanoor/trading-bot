@@ -1,0 +1,20 @@
+2026-04-22 15:16:47 | INFO     | bot.orders | MARKET order | BUY BTCUSDT qty=0.001
+2026-04-22 15:16:47 | INFO     | bot.client | REQUEST POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776851207974}
+2026-04-22 15:16:48 | INFO     | bot.client | RESPONSE /fapi/v1/order | status=400
+2026-04-22 15:16:48 | ERROR    | bot.client | API error: status=400 body={'code': -1021, 'msg': "Timestamp for this request was 1000ms ahead of the server's time."}
+2026-04-22 15:16:48 | ERROR    | __main__ | API Error: Binance API Error 400 (code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 15:17:54 | INFO     | bot.orders | MARKET order | BUY BTCUSDT qty=0.001
+2026-04-22 15:17:54 | INFO     | bot.client | REQUEST POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776851273049}
+2026-04-22 15:17:54 | INFO     | bot.client | RESPONSE /fapi/v1/order | status=400
+2026-04-22 15:17:54 | ERROR    | bot.client | API error: status=400 body={'code': -1021, 'msg': "Timestamp for this request was 1000ms ahead of the server's time."}
+2026-04-22 15:17:54 | ERROR    | __main__ | API Error: Binance API Error 400 (code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 15:21:35 | INFO     | bot.orders | MARKET order | BUY BTCUSDT qty=0.001
+2026-04-22 15:21:35 | INFO     | bot.client | REQUEST POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776851475520}
+2026-04-22 15:21:36 | INFO     | bot.client | RESPONSE /fapi/v1/order | status=200
+2026-04-22 15:21:36 | DEBUG    | bot.client | BODY: {'orderId': 13060922372, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'AsbJebZ4N95UYs1pEuQH5f', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776851476278}
+2026-04-22 15:21:36 | INFO     | __main__ | Success! orderId=13060922372 status=NEW
+2026-04-22 15:22:02 | INFO     | bot.orders | LIMIT order | SELL BTCUSDT qty=0.001 price=85000.0
+2026-04-22 15:22:03 | INFO     | bot.client | REQUEST POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 85000.0, 'timeInForce': 'GTC', 'timestamp': 1776851503133}
+2026-04-22 15:22:04 | INFO     | bot.client | RESPONSE /fapi/v1/order | status=200
+2026-04-22 15:22:04 | DEBUG    | bot.client | BODY: {'orderId': 13060923506, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'qqscYawRPQBIpaslw5JBC6', 'price': '85000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776851503851}
+2026-04-22 15:22:04 | INFO     | __main__ | Success! orderId=13060923506 status=NEW
